@@ -1,0 +1,11 @@
+rules:
+  ssh_bruteforce:
+    pattern: 'Failed password for .* from (\d+\.\d+\.\d+\.\d+)'
+    threshold: 5
+    window: 300
+    action: 'alert'
+  web_bruteforce:
+    pattern: 'POST .*wp-login\.php.* (\d+\.\d+\.\d+\.\d+)'
+    threshold: 3
+    window: 60
+    action: 'alert'
